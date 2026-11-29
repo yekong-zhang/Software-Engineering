@@ -1,0 +1,7 @@
+Third-party sources (excluded from original implementation line counts):
+SQLite 3.51.1 amalgamation, https://www.sqlite.org/2025/sqlite-amalgamation-3510100.zip
+SQLite is dedicated to the public domain: https://www.sqlite.org/copyright.html
+nlohmann/json 3.11.3 single-header library, https://github.com/nlohmann/json/tree/v3.11.3
+MIT license reproduced in JSON_LICENSE.txt; copyright Niels Lohmann and contributors.
+OpenSSL is a system dependency, dynamically linked, not vendored in this source package.
+See https://www.openssl.org/source/license.html for its applicable licensing.

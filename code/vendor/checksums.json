@@ -1,0 +1,22 @@
+[
+  {
+    "file": "JSON_LICENSE.txt",
+    "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14"
+  },
+  {
+    "file": "NOTICE.txt",
+    "sha256": "ba1d9013e173bd2528bc17f6e5d86cd0167dd8f0c73dea4a295aeebc74984c78"
+  },
+  {
+    "file": "json.hpp",
+    "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6"
+  },
+  {
+    "file": "sqlite/sqlite3.c",
+    "sha256": "ff57e8d0a1572b35c17cab9a7dea34616bc12b6fb8b29acf5cb00b6ecf025149"
+  },
+  {
+    "file": "sqlite/sqlite3.h",
+    "sha256": "4340a24cda7bc436d62459c3c5237f67b9ab716ddca872faf8052d0ce0d97119"
+  }
+]

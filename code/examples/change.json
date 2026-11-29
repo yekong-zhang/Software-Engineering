@@ -1,0 +1,12 @@
+{
+  "description": "修改后的活动简介，审核通过前不替换原信息",
+  "sessions": [
+    {
+      "id": "替换为现有场次ID",
+      "location": "城市文化中心3楼",
+      "tickets": [
+        {"id": "替换为现有票种ID", "capacity": 120}
+      ]
+    }
+  ]
+}
