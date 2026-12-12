@@ -1,0 +1,28 @@
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 854078677
+INFO: Loaded 1 modules   (8 inline 8-bit counters): 8 [0x55c7c3edff48, 0x55c7c3edff50), 
+INFO: Loaded 1 PC tables (8 PCs): 8 [0x55c7c3edff50,0x55c7c3edffd0), 
+/tmp/evently-fuzz-m1: Running 1 inputs 1 time(s) each.
+Running: test/fuzz/artifacts/crash-3da89ee273be13437e7ecf760f3fbd4dc0e8d1fe
+==1481== ERROR: libFuzzer: deadly signal
+==1481==WARNING: invalid path to external symbolizer!
+==1481==WARNING: Failed to use and restart external symbolizer!
+    #0 0x55c7c3ebb438  (/tmp/evently-fuzz-m1+0x6f438) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #1 0x55c7c3e8e00c  (/tmp/evently-fuzz-m1+0x4200c) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #2 0x55c7c3e72f87  (/tmp/evently-fuzz-m1+0x26f87) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #3 0x7f65c54a4d6f  (/lib/x86_64-linux-gnu/libc.so.6+0x3fd6f) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #4 0x7f65c54f969b  (/lib/x86_64-linux-gnu/libc.so.6+0x9469b) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #5 0x7f65c54a4c41  (/lib/x86_64-linux-gnu/libc.so.6+0x3fc41) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #6 0x7f65c548d4ab  (/lib/x86_64-linux-gnu/libc.so.6+0x284ab) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #7 0x55c7c3ebc979  (/tmp/evently-fuzz-m1+0x70979) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #8 0x55c7c3e7468a  (/tmp/evently-fuzz-m1+0x2868a) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #9 0x55c7c3e5c583  (/tmp/evently-fuzz-m1+0x10583) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #10 0x55c7c3e626c1  (/tmp/evently-fuzz-m1+0x166c1) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #11 0x55c7c3e8eb76  (/tmp/evently-fuzz-m1+0x42b76) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+    #12 0x7f65c548eca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #13 0x7f65c548ed64  (/lib/x86_64-linux-gnu/libc.so.6+0x29d64) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #14 0x55c7c3e56b70  (/tmp/evently-fuzz-m1+0xab70) (BuildId: 881506d6bcb9e0cd6fa55dc26e0005f59a857398)
+
+NOTE: libFuzzer has rudimentary signal handlers.
+      Combine libFuzzer with AddressSanitizer or similar for better crash reports.
+SUMMARY: libFuzzer: deadly signal

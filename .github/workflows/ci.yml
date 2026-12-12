@@ -1,0 +1,28 @@
+name: Evently C++ Tests
+# 对各分支的推送和拉取请求执行检查
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: sudo apt-get update && sudo apt-get install -y cmake ninja-build g++ libssl-dev
+      # 项目自带 SQLite 源码，CMake 将其一起编译
+      - name: Configure
+        run: |
+          for src in project code .; do
+            if [ -f "$src/CMakeLists.txt" ]; then
+              cmake -S "$src" -B build -G Ninja -DBUILD_TESTING=ON
+              exit $?
+            fi
+          done
+          exit 1
+      - name: Build
+        run: cmake --build build --parallel 2
+      # 执行容量边界、业务回归和命令行帮助检查
+      - name: Test
+        run: ctest --test-dir build --output-on-failure

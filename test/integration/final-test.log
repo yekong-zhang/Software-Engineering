@@ -1,0 +1,123 @@
+UpdateCTestConfiguration  from :/workspace/work/lab4/build-baseline/DartConfiguration.tcl
+Parse Config file:/workspace/work/lab4/build-baseline/DartConfiguration.tcl
+Test project /workspace/work/lab4/build-baseline
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: capacity_boundaries
+
+1: Test command: /workspace/work/lab4/build-baseline/capacity_tests
+1: Working Directory: /workspace/work/lab4/build-baseline
+1: Test timeout computed to be: 1500
+1: -9223372036854775808 expected=0 actual=0
+1: -2 expected=0 actual=0
+1: -1 expected=0 actual=0
+1: 0 expected=0 actual=0
+1: 1 expected=1 actual=1
+1: 2 expected=1 actual=1
+1: 99 expected=1 actual=1
+1: 50000 expected=1 actual=1
+1: 99999 expected=1 actual=1
+1: 100000 expected=1 actual=1
+1: 100001 expected=0 actual=0
+1: 100002 expected=0 actual=0
+1: 9223372036854775807 expected=0 actual=0
+1/3 Test #1: capacity_boundaries ..............   Passed    0.02 sec
+test 2
+    Start 2: evently_business_tests
+
+2: Test command: /workspace/work/lab4/build-baseline/evently_tests
+2: Working Directory: /workspace/work/lab4/build-baseline
+2: Test timeout computed to be: 1500
+2: [PASS] missing_role_target
+2: [PASS] repeat_cancel
+2: [PASS] role_removal_target
+2: [PASS] promotion_to_attendance
+2: [PASS] time_validation
+2: [PASS] auth_roles
+2: [PASS] draft_review_ownership
+2: [PASS] search
+2: [PASS] signup_idempotency_privacy
+2: [PASS] cancel_fifo
+2: [PASS] withdraw_rejoin
+2: [PASS] deadline_expiry
+2: [PASS] check_absence
+2: [PASS] check_boundary_revocation
+2: [PASS] change_isolation
+2: [PASS] capacity_recheck
+2: [PASS] change_time_cancel
+2: [PASS] published_structure_addition
+2: [PASS] scope_cancel
+2: [PASS] preserve_checkin
+2: [PASS] notification_retry
+2: [PASS] fault_atomicity
+2: [PASS] export_audit
+2: [PASS] restart_history
+2: [PASS] atomic_file_export
+2: [PASS] cancel_fault_promotion_race
+2: [PASS] input_types_scope_auth
+2: [PASS] concurrent_last_place
+2: [PASS] concurrent_cross_ticket_checkin
+2: [PASS] concurrent_cancel_signup
+2: Cases: 30, failed: 0, assertions: 185
+2/3 Test #2: evently_business_tests ...........   Passed   13.22 sec
+test 3
+    Start 3: evently_cli_help
+
+3: Test command: /workspace/work/lab4/build-baseline/evently "help"
+3: Working Directory: /workspace/work/lab4/build-baseline
+3: Test timeout computed to be: 1500
+3: Evently 活动票务与报名系统（C++17 / SQLite）
+3: 用法：evently [--db data/evently.db] <命令> [参数]
+3: 认证：登录后用 --token TOKEN 或环境变量 EVENTLY_TOKEN；会话默认8小时。
+3: 密码：推荐 EVENTLY_PASSWORD 环境变量或交互输入；--password仅便于本地演示。
+3: 
+3: 首次运行与账号：
+3:   demo                              在空数据库生成六个演示账号及活动
+3:   init-admin --account A             仅无管理员时允许创建管理员
+3:   register --account A               注册参与者；不接受角色参数
+3:   login --account A                 返回登录令牌
+3:   logout | me | users               退出、本人资料、管理员查询账号
+3:   role-add/role-remove --user ID --role PARTICIPANT|ORGANIZER|CHECKER|ADMIN
+3: 
+3: 活动、场次、票种和审核：
+3:   discover [--keyword K --city C --category C --from ISO --until ISO]
+3:   detail --event ID                 公开活动详情，非公开活动需授权
+3:   my-events                         组织者本人的活动
+3:   create-event --name N --category C --description D
+3:   edit-draft --event ID --file patch.json
+3:   add-session --event ID --file session.json
+3:   add-ticket --session ID --name N --description D --capacity N
+3:   submit --event ID                 提交首次审核
+3:   request-change --event ID --file patch.json
+3:   reviews | changes --event ID      管理员审核列表、组织者变更记录
+3:   review --review ID [--approve] [--reason R]  不带approve表示驳回，原因必填
+3:   cancel-scope --kind event|session|ticket --id ID --reason R
+3:   authorize --session ID --user ID [--revoke]
+3: 
+3: 报名、候补与检票：
+3:   signup/waitlist --ticket ID --name N --contact C --key K
+3:   my-registrations | credential --registration ID
+3:   cancel-registration/withdraw --registration ID --key K
+3:   check-in --session ID --credential CODE
+3: 
+3: 统计、通知与日志：
+3:   stats --event ID | platform-stats
+3:   roster/export --event ID [--session ID --ticket ID --status S]（export另需--output FILE）
+3:   notifications
+3:   logs [--actor USER_ID --action ACTION --from ISO --until ISO]
+3:   worker [--watch --interval N]      管理员执行到期任务和通知；watch持续运行
+3:   console                           交互菜单，无需手工管理登录令牌
+3: 
+3: 所有时间采用ISO8601，例如2026-12-12T14:00:00+08:00；输出时间戳为UTC秒。
+3: export先写临时文件，完整保存后再改名；成功返回JSON，拒绝覆盖已有文件。
+3: 会话令牌是敏感信息；请勿将真实数据、令牌或密码提交至Git。
+3/3 Test #3: evently_cli_help .................   Passed    0.00 sec
+
+100% tests passed out of 3
+
+Total Test time (real) =  13.24 sec

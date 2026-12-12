@@ -1,0 +1,31 @@
+[FAIL] missing_role_target: expected error: NOT_FOUND
+[FAIL] repeat_cancel: line 130: f.app.context.db.scalar("SELECT COUNT(*) FROM outbox_events " "WHERE kind='SCOPE_CANCELLED'") == 1
+[FAIL] role_removal_target: 不能撤销最后一位管理员
+[PASS] promotion_to_attendance
+[PASS] time_validation
+[PASS] auth_roles
+[PASS] draft_review_ownership
+[PASS] search
+[PASS] signup_idempotency_privacy
+[PASS] cancel_fifo
+[PASS] withdraw_rejoin
+[PASS] deadline_expiry
+[PASS] check_absence
+[PASS] check_boundary_revocation
+[PASS] change_isolation
+[PASS] capacity_recheck
+[PASS] change_time_cancel
+[PASS] published_structure_addition
+[PASS] scope_cancel
+[PASS] preserve_checkin
+[PASS] notification_retry
+[PASS] fault_atomicity
+[PASS] export_audit
+[PASS] restart_history
+[PASS] atomic_file_export
+[PASS] cancel_fault_promotion_race
+[PASS] input_types_scope_auth
+[PASS] concurrent_last_place
+[PASS] concurrent_cross_ticket_checkin
+[PASS] concurrent_cancel_signup
+Cases: 30, failed: 3, assertions: 182

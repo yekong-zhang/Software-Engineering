@@ -1,0 +1,10 @@
+[
+  {
+    "name": "knownConditionTrueFalse",
+    "File": "src/reporting.cpp",
+    "Line": 165,
+    "At": "if (installed)",
+    "source": "基线",
+    "evidence": "atomic_file_export: 文件改名后注入 before_commit 异常，观测到输出存在且回滚后移除"
+  }
+]

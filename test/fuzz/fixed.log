@@ -1,0 +1,12 @@
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 241870025
+INFO: Loaded 1 modules   (8 inline 8-bit counters): 8 [0x55b721ef0f48, 0x55b721ef0f50), 
+INFO: Loaded 1 PC tables (8 PCs): 8 [0x55b721ef0f50,0x55b721ef0fd0), 
+INFO:        6 files found in /tmp/evently-corpus
+INFO: seed corpus: files: 6 min: 8b max: 8b total: 48b rss: 25Mb
+#7	INITED cov: 6 ft: 6 corp: 3/24b exec/s: 0 rss: 25Mb
+#15	NEW    cov: 7 ft: 7 corp: 4/31b lim: 8 exec/s: 0 rss: 25Mb L: 7/8 MS: 3 ChangeBit-ShuffleBytes-EraseBytes-
+#17	REDUCE cov: 7 ft: 7 corp: 4/30b lim: 8 exec/s: 0 rss: 25Mb L: 6/8 MS: 2 ChangeBinInt-EraseBytes-
+#88	REDUCE cov: 7 ft: 7 corp: 4/25b lim: 8 exec/s: 0 rss: 25Mb L: 1/8 MS: 1 CrossOver-
+#100000	DONE   cov: 7 ft: 7 corp: 4/25b lim: 8 exec/s: 0 rss: 25Mb
+Done 100000 runs in 0 second(s)

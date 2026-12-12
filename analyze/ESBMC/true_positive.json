@@ -1,0 +1,26 @@
+[
+  {
+    "name": "有效下界1被拒绝",
+    "File": "test/injected/M1/capacity.hpp",
+    "Line": 7,
+    "At": "return capacity > 1 && capacity <= 100000;",
+    "source": "植入",
+    "evidence": "analyze/ESBMC/M1.log"
+  },
+  {
+    "name": "析取条件恒真",
+    "File": "test/injected/M2/capacity.hpp",
+    "Line": 7,
+    "At": "return capacity >= 1 || capacity <= 100000;",
+    "source": "植入",
+    "evidence": "analyze/ESBMC/M2.log"
+  },
+  {
+    "name": "窄化到16位丢失容量信息",
+    "File": "test/injected/M3/capacity.hpp",
+    "Line": 7,
+    "At": "return static_cast<std::uint16_t>(capacity) >= 1 && static_cast<std::uint16_t>(capacity) <= 100000;",
+    "source": "植入",
+    "evidence": "analyze/ESBMC/M3.log"
+  }
+]

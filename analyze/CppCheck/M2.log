@@ -1,0 +1,1 @@
+test/injected/M2/capacity.hpp:7:incorrectLogicOperator:Logical disjunction always evaluates to true: capacity >= 1 || capacity <= 100000.

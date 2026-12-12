@@ -1,0 +1,99 @@
+UpdateCTestConfiguration  from :/workspace/work/lab4/build-baseline/DartConfiguration.tcl
+Parse Config file:/workspace/work/lab4/build-baseline/DartConfiguration.tcl
+Test project /workspace/work/lab4/build-baseline
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: evently_business_tests
+
+1: Test command: /workspace/work/lab4/build-baseline/evently_tests
+1: Working Directory: /workspace/work/lab4/build-baseline
+1: Test timeout computed to be: 1500
+1: [PASS] time_validation
+1: [PASS] auth_roles
+1: [PASS] draft_review_ownership
+1: [PASS] search
+1: [PASS] signup_idempotency_privacy
+1: [PASS] cancel_fifo
+1: [PASS] withdraw_rejoin
+1: [PASS] deadline_expiry
+1: [PASS] check_absence
+1: [PASS] check_boundary_revocation
+1: [PASS] change_isolation
+1: [PASS] capacity_recheck
+1: [PASS] change_time_cancel
+1: [PASS] published_structure_addition
+1: [PASS] scope_cancel
+1: [PASS] preserve_checkin
+1: [PASS] notification_retry
+1: [PASS] fault_atomicity
+1: [PASS] export_audit
+1: [PASS] restart_history
+1: [PASS] atomic_file_export
+1: [PASS] cancel_fault_promotion_race
+1: [PASS] input_types_scope_auth
+1: [PASS] concurrent_last_place
+1: [PASS] concurrent_cross_ticket_checkin
+1: [PASS] concurrent_cancel_signup
+1: Cases: 26, failed: 0, assertions: 171
+1/2 Test #1: evently_business_tests ...........   Passed   13.68 sec
+test 2
+    Start 2: evently_cli_help
+
+2: Test command: /workspace/work/lab4/build-baseline/evently "help"
+2: Working Directory: /workspace/work/lab4/build-baseline
+2: Test timeout computed to be: 1500
+2: Evently 活动票务与报名系统（C++17 / SQLite）
+2: 用法：evently [--db data/evently.db] <命令> [参数]
+2: 认证：登录后用 --token TOKEN 或环境变量 EVENTLY_TOKEN；会话默认8小时。
+2: 密码：推荐 EVENTLY_PASSWORD 环境变量或交互输入；--password仅便于本地演示。
+2: 
+2: 首次运行与账号：
+2:   demo                              在空数据库生成六个演示账号及活动
+2:   init-admin --account A             仅无管理员时允许创建管理员
+2:   register --account A               注册参与者；不接受角色参数
+2:   login --account A                 返回登录令牌
+2:   logout | me | users               退出、本人资料、管理员查询账号
+2:   role-add/role-remove --user ID --role PARTICIPANT|ORGANIZER|CHECKER|ADMIN
+2: 
+2: 活动、场次、票种和审核：
+2:   discover [--keyword K --city C --category C --from ISO --until ISO]
+2:   detail --event ID                 公开活动详情，非公开活动需授权
+2:   my-events                         组织者本人的活动
+2:   create-event --name N --category C --description D
+2:   edit-draft --event ID --file patch.json
+2:   add-session --event ID --file session.json
+2:   add-ticket --session ID --name N --description D --capacity N
+2:   submit --event ID                 提交首次审核
+2:   request-change --event ID --file patch.json
+2:   reviews | changes --event ID      管理员审核列表、组织者变更记录
+2:   review --review ID [--approve] [--reason R]  不带approve表示驳回，原因必填
+2:   cancel-scope --kind event|session|ticket --id ID --reason R
+2:   authorize --session ID --user ID [--revoke]
+2: 
+2: 报名、候补与检票：
+2:   signup/waitlist --ticket ID --name N --contact C --key K
+2:   my-registrations | credential --registration ID
+2:   cancel-registration/withdraw --registration ID --key K
+2:   check-in --session ID --credential CODE
+2: 
+2: 统计、通知与日志：
+2:   stats --event ID | platform-stats
+2:   roster/export --event ID [--session ID --ticket ID --status S]（export另需--output FILE）
+2:   notifications
+2:   logs [--actor USER_ID --action ACTION --from ISO --until ISO]
+2:   worker [--watch --interval N]      管理员执行到期任务和通知；watch持续运行
+2:   console                           交互菜单，无需手工管理登录令牌
+2: 
+2: 所有时间采用ISO8601，例如2026-12-12T14:00:00+08:00；输出时间戳为UTC秒。
+2: export先写临时文件，完整保存后再改名；成功返回JSON，拒绝覆盖已有文件。
+2: 会话令牌是敏感信息；请勿将真实数据、令牌或密码提交至Git。
+2/2 Test #2: evently_cli_help .................   Passed    0.00 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =  13.68 sec

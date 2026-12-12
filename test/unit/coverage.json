@@ -1,0 +1,38 @@
+{
+  "evently::TicketSpec::validate() const": {
+    "lines": [
+      [
+        180,
+        13
+      ],
+      [
+        181,
+        26
+      ],
+      [
+        182,
+        26
+      ],
+      [
+        183,
+        46
+      ],
+      [
+        184,
+        6
+      ]
+    ]
+  },
+  "evently::validCapacity(long)": {
+    "lines": [
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        13
+      ]
+    ]
+  }
+}

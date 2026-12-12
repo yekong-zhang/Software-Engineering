@@ -1,0 +1,10 @@
+[
+  {
+    "name": "incorrectLogicOperator",
+    "File": "test/injected/M2/capacity.hpp",
+    "Line": 7,
+    "At": "return capacity >= 1 || capacity <= 100000;",
+    "source": "植入",
+    "evidence": "analyze/CppCheck/M2.log"
+  }
+]

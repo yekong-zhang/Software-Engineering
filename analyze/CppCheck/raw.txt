@@ -1,0 +1,9 @@
+baseline-code/src/auth.cpp:72:useStlAlgorithm:Consider using std::transform algorithm instead of a raw loop.
+baseline-code/src/booking.cpp:47:shadowFunction:Local variable 'credential' shadows outer function
+baseline-code/src/catalog.cpp:0:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+baseline-code/src/catalog.cpp:282:useStlAlgorithm:Consider using std::transform algorithm instead of a raw loop.
+baseline-code/src/catalog.cpp:395:useStlAlgorithm:Consider using std::transform algorithm instead of a raw loop.
+baseline-code/src/cli.cpp:0:normalCheckLevelMaxBranches:Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches.
+baseline-code/src/cli.cpp:189:useStlAlgorithm:Consider using std::transform algorithm instead of a raw loop.
+baseline-code/src/domain.cpp:63:useStlAlgorithm:Consider using std::any_of algorithm instead of a raw loop.
+baseline-code/src/reporting.cpp:165:knownConditionTrueFalse:Condition 'installed' is always false

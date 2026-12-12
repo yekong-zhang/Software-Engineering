@@ -1,0 +1,48 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing test/injected/verify.cpp
+In file included from test/injected/verify.cpp:1:
+test/injected/M3/capacity.hpp:7:92: warning: result of comparison of constant 100000 with expression of type 'std::uint16_t' (aka 'unsigned short') is always true [-Wtautological-constant-out-of-range-compare]
+    7 |   return static_cast<std::uint16_t>(capacity) >= 1 && static_cast<std::uint16_t>(capacity) <= 100000;
+      |                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.101s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.000s (34 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 27 assignments)
+Generated 1 VCC(s), 1 remaining after simplification (7 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.001s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file test/injected/verify.cpp line 5 column 3 function main thread 0
+----------------------------------------------------
+  n = 100002 (00000000 00000000 00000000 00000000 00000000 00000001 10000110 10100010)
+
+State 2 file test/injected/verify.cpp line 7 column 3 function main thread 0
+----------------------------------------------------
+  expected = 0
+
+State 3 file test/injected/verify.cpp line 8 column 3 function main thread 0
+----------------------------------------------------
+Violated property:
+  file test/injected/verify.cpp line 8 column 3 function main
+  assertion evently::validCapacity(n) == expected
+  (signed int)return_value$_validCapacity$2 == (signed int)expected
+
+
+** Results:
+test/injected/verify.cpp, function main
+  FAILED       [main.assertion.1]  line 8  assertion evently::validCapacity(n) == expected
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 linux

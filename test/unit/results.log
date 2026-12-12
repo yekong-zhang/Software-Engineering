@@ -1,0 +1,13 @@
+-9223372036854775808 expected=0 actual=0
+-2 expected=0 actual=0
+-1 expected=0 actual=0
+0 expected=0 actual=0
+1 expected=1 actual=1
+2 expected=1 actual=1
+99 expected=1 actual=1
+50000 expected=1 actual=1
+99999 expected=1 actual=1
+100000 expected=1 actual=1
+100001 expected=0 actual=0
+100002 expected=0 actual=0
+9223372036854775807 expected=0 actual=0
